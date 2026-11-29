@@ -2,9 +2,9 @@
 
 using UnrealBuildTool;
 
-public class Lab1 : ModuleRules
+public class Rescatadoros : ModuleRules
 {
-	public Lab1(ReadOnlyTargetRules Target) : base(Target)
+	public Rescatadoros(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 

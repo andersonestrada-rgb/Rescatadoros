@@ -3,7 +3,7 @@
 	"EngineAssociation": "5.8",
 	"Modules": [
 		{
-			"Name": "Lab1",
+			"Name": "Rescatadoros",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
 		},

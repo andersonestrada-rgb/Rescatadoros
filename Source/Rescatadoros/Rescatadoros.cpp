@@ -3,4 +3,4 @@
 #include "CoreMinimal.h"
 #include "Modules/ModuleManager.h"
 
-IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, Lab1, "Lab1");
+IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, Rescatadoros, "Rescatadoros");

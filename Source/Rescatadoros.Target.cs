@@ -3,14 +3,14 @@
 using UnrealBuildTool;
 using System.Collections.Generic;
 
-public class Lab1Target : TargetRules
+public class RescatadorosTarget : TargetRules
 {
-	public Lab1Target(TargetInfo Target) : base(Target)
+	public RescatadorosTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.Latest;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
 
-		ExtraModuleNames.Add("Lab1");
+		ExtraModuleNames.Add("Rescatadoros");
 	}
 }
