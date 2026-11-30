@@ -1,6 +1,8 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "{EC773068-4236-9444-1D4D-7A8EC07772E6}",
+	"Category": "",
+	"Description": "",
 	"Modules": [
 		{
 			"Name": "Rescatadoros",
@@ -13,8 +15,6 @@
 			"LoadingPhase": "Default"
 		}
 	],
-	"Category": "",
-	"Description": "",
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
